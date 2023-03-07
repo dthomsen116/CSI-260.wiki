@@ -1,4 +1,4 @@
-Please create a study guide for an advanced python class focused on object oriented programming. I will list below topics that should be covered, however, please add anything you deem important to my list. Additionally, include a code snippit that may help with explaining any topics. 
+[Please Create](https://platform.openai.com/playground) a study guide for an advanced python class focused on object oriented programming. I will list below topics that should be covered, however, please add anything you deem important to my list. Additionally, include a code snippit that may help with explaining any topics. 
 
 Please also format your response into markdown text.
 
